@@ -23,4 +23,5 @@
 [Az UCLA ATS oldala](http://www.ats.ucla.edu/stat/)
 
 <br>
+
 Nincs itt, amit keresel? [Írj nekünk!](Szerzők)
