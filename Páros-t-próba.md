@@ -11,23 +11,23 @@ A reakcióidő adatok arányskálának számítanak, és mivel egy csoportunk va
 ## A példa megoldása SPSS-ben
 A páros t-próba az SPSS-ben a következő útvonalon érhető el: Analyze > Compare Means > Paired-Sample T Test. A próba futtatásához csupán a két vizsgált változót kell kiválasztanunk:
 
-![ ](Parost1.JPG)
+![ ](Parost1.jpeg)
 
-![ ](Parost2.JPG)
+![ ](Parost2.jpeg)
 
 A páros t-próba alapján megállapítható, hogy szignifikáns különbség van a páros és páratlan számok átlagában (t(19)=4,049, p=0,001). A vizsgálati személyek a páros számokra átlagosan gyorsabban válaszoltak (átlag=504,27, szórás=40,03), mint a páratlan számokra (átlag=523,44, szórás=46,04). 
 
-![ ](Parost3.JPG)
+![ ](Parost3.jpeg)
 
 ## A példa megoldása Excelben
 A páros t-próbát az Excellel is ki tudjuk számolni az Adatelemzés nevű bővítmény segítségével. 
 Válasszuk ki az Eszközök > Adatelemzés parancsnál a Kétmintás párosított t-próba a várható értékre opciót! Ezután jelöljük ki a megfelelő bemeneti és kimeneti tartományt: 
 
-![ ](Parostexcel1.JPG)
+![ ](Parostexcel1.jpeg)
 
 Az Excelben meg tudjuk nézni a páros t-próba egyszélű és kétszélű változatát is. Az alapvető különbség a két változat között, hogy a kétszélűnél a szignifikáns eredmény alapján csak az átlagok nemegyezésére következtethetünk, az egyszélű változat viszont ennél specifikusabb, segítségével tesztelhetünk például egy olyan előfeltételezést, hogy az első változó átlaga nagyobb, mint a másodiké. Mivel a legtöbb vizsgálat a kétszélű változatot használja, ezért ez utóbbira nem térünk ki részletesebben (pontosabb leírásuk megtalálható a legtöbb statisztika könyvben). Az SPSS-ben csak a kétszélű változatot tudjuk kiszámolni.
 
-![ ](Parostexcel2.JPG)
+![ ](Parostexcel2.jpeg)
 
 ## Páros t-próba [[CogStat]]ban
 
