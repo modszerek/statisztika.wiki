@@ -3,7 +3,7 @@
 * A próbának nincs előfeltétele, így a [[páros t-próba]] nemparametrikus alternatívájának is tekinthető. 
 
 ## Példa a páros Wilcoxon-próbához
-Ötödik osztályos tanulók a nyelvtant vagy az irodalmat szeretik-e jobban? (Az adatok a [[statisztika.xls]] ’tantargyi_attitud’ fülénél találhatóak.)
+Ötödik osztályos tanulók a nyelvtant vagy az irodalmat szeretik-e jobban? (Az adatok a [Statisztika.xls](Statisztika.xls) ’tantargyi_attitud’ fülénél találhatóak.)
 
 ## A próba kiválasztásának szempontjai
 Az attitűdök egy ötfokú skálán vannak kódolva, ahol az 1-es jelöli, hogy egyáltalán nem szereti az adott tantárgyat, az 5-ös pedig, hogy kifejezetten szereti (ezt ordinális változóként kezeljük). Mivel egy csoportnál (az ötödik évfolyamos tanulók) mért két változót (irodalom és nyelvtan attitűd) hasonlítunk össze, ezért a Wilcoxon-próba a megfelelő eljárás.
