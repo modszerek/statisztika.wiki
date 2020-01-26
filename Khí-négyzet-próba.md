@@ -40,6 +40,7 @@ Statistics > Chi-sqare
 
 post-hoc elemzéshez: Cells > Residuals > Adjusted standardized (ha ennek az értékenek az abszolútértéke 2-nél nagyobb, akkor szignifikáns)
 
+<br>
 
 2. Analyze > Tables > Custom tables
 
