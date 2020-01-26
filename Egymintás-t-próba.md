@@ -16,13 +16,13 @@ Mivel egyetlen csoportunk van (felnőttek), és egy életkorra vonatkozó adatot
 Mivel ebben a vizsgálatban nem csak felnőttek vettek részt (hanem óvodás és ötödik osztályos gyermekek is),  először végezzünk el egy szűrést, hogy csak a felnőttek adatai kerüljenek bele az elemzésbe. 
 Az egymintás t-próbát az Analyze > Compare Means > One-Sample T Test parancsnál találjuk.
 
-![Az egymintás t-próba paramétereinek beállítása](Egymintast1.JPG)
+![Az egymintás t-próba paramétereinek beállítása](Egymintast1.jpeg)
 
-![Az egymintás t-próba eredménye](Egymintast2.JPG)
+![Az egymintás t-próba eredménye](Egymintast2.jpeg)
 
 Az egymintás t-próba alapján elmondható, hogy nincs szignifikáns különbség az általunk vizsgált csoport életkori átlaga és a korábbi életkori átlag között (t(21)=0,243, p=0,811). Az általunk vizsgált csoport életkora átlagosan 26,09 (szórás=9,10).
 
-![Az egymintás t-próbával vizsgált változó leíró statisztikái](Egymintast3.JPG)
+![Az egymintás t-próbával vizsgált változó leíró statisztikái](Egymintast3.jpeg)
 
 ## Egymintás t-próba [[CogStat]]ban
 
