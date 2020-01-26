@@ -3,7 +3,7 @@
 * A próba előfeltétele a normális eloszlás. Mivel azonban a próba robusztus, a normálistól kicsit eltérő eloszlás nem nagyon torzítja el az eredményeket.
 
 ## Példa a páros t-próbához
-A párossági hatás szerint gyorsabban tudjuk eldönteni egy számról azt, hogy páros, mint azt, hogy páratlan (Hines, 1990). Ellenőrizzük ezt egy egyetemistákból álló csoportnál! (Az adatok megtalálhatók a [[statisztika.xls]] ’paros_paratlan’ fülénél.)
+A párossági hatás szerint gyorsabban tudjuk eldönteni egy számról azt, hogy páros, mint azt, hogy páratlan (Hines, 1990). Ellenőrizzük ezt egy egyetemistákból álló csoportnál! (Az adatok megtalálhatók a [Statisztika.xls](Statisztika.xls) ’paros_paratlan’ fülénél.)
 
 ## A próba kiválasztásának szempontjai
 A reakcióidő adatok arányskálának számítanak, és mivel egy csoportunk van (ugyanazoknál a személyeknél hasonlítjuk össze a páros és páratlan számokra adott válaszok reakcióidejét), ezért a páros t-próbát kell alkalmaznunk.
