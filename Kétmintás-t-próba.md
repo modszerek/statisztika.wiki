@@ -20,15 +20,15 @@ A szórásegyezés ellenőrzését nem kell külön elvégeznünk, mivel ezt az 
 A kétmintás t-próbát az Analyze > Compare Means > Independent Samples T Testnél találjuk. 
 A következő paramétereket kell beállítani a próba elvégzéséhez:
 
-![ ](Ketmintast1.JPG)
+![ ](Ketmintast1.jpeg)
 
 A lenti táblázatot a következő módon kell értelmezni: ha a két csoportban megegyezik a szórás (Levene teszt szignifikanciaszintje nagyobb, mint 0,05), akkor a felső sor adatait tekintjük mérvadónak, ez a tényleges kétmintás t-próba. Ha viszont a szórások különböznek (a Levene teszt szignifikáns), akkor az alsó sort kell figyelembe venni, ami a Welch-féle d-próba. Általában azonban nagyon kis különbség szokott lenni a kétmintás t- és a Welch-féle d-próba eredményében, ezért gyakran nem is derül ki, ha valaki véletlenül a másik sor adatait fogadja el, a helyes elemzés érdekében azonban mindenképp érdemes odafigyelni erre és a szórásegyezés teszt alapján választani ki a megfelelő adatokat. 
 
-![ ](Ketmintast2.JPG)
+![ ](Ketmintast2.jpeg)
 
 A kétmintás t-próba alapján tehát megállapítható, hogy a két csoport átlaga nem különbözik egymástól szignifikánsan (t(41)=-0,701, p=0,487). A spanyol egyetemista nők átlagos Raven IQ-pontszáma 55,77 (szórás=3,95), a férfiaké pedig 56,59 (szórás=3,39).
 
-![ ](Ketmintast3.JPG)
+![ ](Ketmintast3.jpeg)
 
 ## A példa megoldása Excelben
 A kétmintás t-próba elvégzése előtt az adatainkat rendezni kell a ’nem’ változó értékei szerint, mivel a sorokban keverve vannak a nők és a férfiak adatai. Ezt könnyen megtehetjük az Adatok > Sorbarendezés parancsra kattintva. Itt több sorbarendezési szempontot is ki tudunk választani, nekünk viszont most csak a ’nem’ változó szerinti csoportosításra van szükségünk.
@@ -36,11 +36,11 @@ A kétmintás t-próba elvégzése előtt az adatainkat rendezni kell a ’nem�
 Mivel az Excelben nincs automatikusan hozzákapcsolva a kétmintás t-próbához a szórásegyezés ellenőrzése, ezért ezt ne felejtsük el külön elvégezni! 
 Mivel példánk esetében előzetesen megállapítottuk a szórások egyezését, ezért a kétmintás t-próba elvégzéséhez az Eszközök > Adatelemzés > Kétmintás t-próba egyenlő szórásnégyzeteknél parancsra kattintunk. A következő beállításokat kell végrehajtanunk:
 
-![ ](Ketmintastexcel1.JPG)
+![ ](Ketmintastexcel1.jpeg)
 
 Az Excelben meg tudjuk nézni a kétmintás t-próba egyszélű és kétszélű változatát is. Az alapvető különbség a két változat között, hogy a kétszélűnél a szignifikáns eredmény alapján csak az átlagok nemegyezésére következtethetünk, az egyszélű változat viszont ennél specifikusabb, segítségével tesztelhetünk például egy olyan előfeltételezést, hogy az első változó átlaga nagyobb, mint a másodiké. Mivel a legtöbb vizsgálat a kétszélű változatot használja, ezért ez utóbbira nem térünk ki részletesebben (pontosabb leírásuk megtalálható a legtöbb statisztika könyvben). Az SPSS-ben csak a kétszélű változatot tudjuk kiszámolni.
 
-![ ](Ketmintastexcel2.JPG)
+![ ](Ketmintastexcel2.jpeg)
 
 ## Kétmintás t-próba [[CogStat]]ban
 
