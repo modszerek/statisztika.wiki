@@ -5,7 +5,7 @@
 ## Példa a Mann-Whitney próbához
 A válaszfacilitáció elmélete (Allen, Kendrick, Under & McCall, 1989) szerint izgalmkeltő helyzetben a domináns válasz fog megerősítődni, például ha vonzódunk valakihez, egy más forrásból származó izgalom növelheti ezt a vonzalmat, ha viszont valaki ellenszenves a számunkra, akkor az ellenszenvünk fog tovább növekedni.
 Egy vizsgálatban egyetemista nők egy csoportja egy izgalomkeltő filmrészlet, a másik csoport pedig egy semleges filmrészlet után nézte meg egy ellenszenves férfi bemutatkozó filmjét, majd azt kellett eldönteniük, hogy mennyire szívesen találkoznának, ismerkednének meg vele, stb. 
-Ellenőrizzük, hogy van-e különbség a kísérleti személyek ítéleteiben aszerint, hogy előzetesen izgalomkeltő filmrészletet néztek-e: szívesebben találkoznának-e a bemutatkozó férfival? (Az adatokat a [[statisztika.xls]] ’izgalomkeltes’ fülénél találhatjuk)
+Ellenőrizzük, hogy van-e különbség a kísérleti személyek ítéleteiben aszerint, hogy előzetesen izgalomkeltő filmrészletet néztek-e: szívesebben találkoznának-e a bemutatkozó férfival? (Az adatokat a [Statisztika.xls](Statisztika.xls) ’izgalomkeltes’ fülénél találhatjuk)
 
 ## A próba kiválasztásának szempontjai
 A válaszok egy hatfokú skálán vannak rögzítve (ahol az 1 jelentette a teljes egyet nem értést, a 6 pedig a teljes egyetértést), ami ordinális változónak tekinthető. Két független csoportunk van, akiket ugyanarról kérdeztünk meg, tehát a  megfelelő eljárás a Mann-Whitney próba lehet.
