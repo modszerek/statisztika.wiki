@@ -6,10 +6,10 @@
   * normális eloszlás – Mivel azonban robusztus erre nézve, a próba akkor is végrehajtható, ha az eloszlás nem tér el lényegesen a normálistól.
   * szórásegyezés - Ezt a Levene-féle F-próba segítségével ellenőrizhetjük.
 
-Ha az egyik csoport csak 1 főből áll (esetelemzés), akkor a [[Módosított t-próba|Módosított t-próbát]] lehet használni.
+Ha az egyik csoport csak 1 főből áll (esetelemzés), akkor a [[Módosított t-próba]]t lehet használni.
 
 ## Példa a kétmintás t-próbához
-Egy vizsgálat során spanyol egyetemisták intelligenciáját mérték fel. Nézzük meg, van-e nemi különbség a Raven teszttel mért IQ-pontszámokban! (Az adatok a [[statisztika.xls]] ’Raven’ fülénél találhatóak.)
+Egy vizsgálat során spanyol egyetemisták intelligenciáját mérték fel. Nézzük meg, van-e nemi különbség a Raven teszttel mért IQ-pontszámokban! (Az adatok a [Statisztika.xls](Statisztika.xls) ’Raven’ fülénél találhatóak.)
 
 ## A próba kiválasztásának szempontjai
 A nemi különbségek vizsgálata azt jelenti, hogy két, egymástól független csoportot hasonlítunk össze: a nőket és férfiakat. A vizsgált változónkat (a Raven teszten elért pontszámok) tekinthetjük intervallumváltozónak. Ez a két paraméter alapján a kétmintás t-próbát (ill. Welch-féle d-próbát) választjuk ki.
