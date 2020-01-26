@@ -13,12 +13,12 @@ A válaszok egy hatfokú skálán vannak rögzítve (ahol az 1 jelentette a telj
 ## A példa megoldása SPSS-ben
 A Mann-Whitney próba az Analyze > Nonparametric Tests > 2 Independent Samples-nél található. A következő ábra mutatja a szükséges beállításokat:
 
-![](Mannwhitney2.jpg)
+![ ](Mannwhitney2.jpg)
 
 Az eredmény-táblázatból látható, hogy szignifikáns különbség van a két csoport között. Azok a személyek, akik az izgalomkeltő filmrészletet nézték meg (film=2), negatívabban értékelték a filmen bemutatkozó férfit, kevésbé szívesen találkoznának vele (a rangszámok átlaga kisebb, mint az első csoportnál, lásd alább a második táblázatban). 
 Ez összhangban van a válaszfacilitáció elméletével.
 
-![](Mannwhitney3.jpg)
+![ ](Mannwhitney3.jpg)
 
 ## Mann-Whitney-próba [[CogStat]]ban
 
