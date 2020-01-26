@@ -11,11 +11,11 @@ Három egymástól független csoportunk van: az ötödik, a kilencedik és a ti
 ## A példa megoldása SPSS-ben
 A Kruskal-Wallis próba az Analyze > Nonparametric Tests > K Independent Samples-nél található. A következő ábra mutatja a szükséges beállításokat a próba elvégzéséhez:
 
-![](Kruskalwallis2.jpg)
+![ ](Kruskalwallis2.jpg)
 
 Az első eredmény-táblázatból látható, hogy nincs szignifikáns különbség a csoportok között a három tanulócsoport irodalom óra iránti attitűdje megegyezik. A második táblázatban pedig meg tudjuk nézni a csoportok rangszám átlagait:
 
-![](Kruskalwallis3.jpg)
+![ ](Kruskalwallis3.jpg)
 
 ## Kruskal-Wallis próba [[CogStat]]ban
 
