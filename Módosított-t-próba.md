@@ -31,7 +31,7 @@ A kisebb kontrollcsoporttal való összevetéshez Crawford és Howell (1998) a S
 eljárás  az  esetet  mintaként  kezeli  (N=1),  amely  lehetővé  teszi  a  variancia  kiszámítását.  A 
 képlet Crawford és Howell kisebb módosításaival a következő: 
 
-![ ](modt_fig1.jpg)
+![ ](Modt_fig1.jpg)
  
 Ahol X1=az esethez tartozó érték, X2=a kontrollcsoport átlaga, S2=a kontrollcsoport szórása 
 és N2=a kontrollcsoport elemszáma.
@@ -41,7 +41,7 @@ Tegyük fel, hogy az általunk vizsgált eset 32 pontot ért el egy verbális mu
 feladatban. A személyhez korban és nem nemben illesztett kontrollcsoport 12 főből áll, a 
 kontrollcsoport átlagos eredménye a feladatban 51 pont, a szórás pedig 10. 
 
-![ ](modt_fig2.jpg)
+![ ](Modt_fig2.jpg)
 
 Mivel a szabadságfok érteke 11 a kiválasztott szignifikanciaszint mellett (ez legyen 
 esetünkben 0.05), a kritikus t értek: 1.79. Így tehát kijelenthető, hogy az esethez tartozó érték 
@@ -55,9 +55,9 @@ módosított t próba. A program a következő értékek megadásával végzi el
 kontrollcsoport átlaga, kontrollcsoport szórása és a kontrollcsoport elemszáma, illetve az 
 esethez tartozó érték.
 
-![ ](modt_fig4.jpg) 
+![ ](Modt_fig4.jpg) 
  
-![ ](modt_fig3.jpg)
+![ ](Modt_fig3.jpg)
 
 
 ## Módosított t-próba [[CogStat]]ban
