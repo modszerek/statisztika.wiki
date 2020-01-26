@@ -57,7 +57,7 @@ esethez tartozó érték.
 
 ![ ](Modt_fig4.jpg) 
  
-![ ](Modt_fig3.jpg)
+![ ](600px-Modt_fig3.jpg)
 
 
 ## Módosított t-próba [[CogStat]]ban
