@@ -13,15 +13,15 @@ Mivel 3 személy végezte az adatfelvételt, ezért három csoportunk van, és m
 ## Példa megoldása SPSS-ben
 Az egyszempontos varianciaanalízis az Analyze > Compare Means > One-Way ANOVA paranccsal érhető el. Az alábbi ábra mutatja, hogy milyen beállítások szükségesek a próba elvégzéséhez:
 
-![](Anova2.jpg)
+![ ](Anova2.jpg)
 
 A Levene-próba eredménye nem szignifikáns, tehát a szórásegyezés feltétele teljesül (F(2,175)=1,933, p=0,148):
 
-![](Anova3.jpg)
+![ ](Anova3.jpg)
 
 Az egyszempontos variancia-analízis alapján megállapítható, hogy a hallási mondatterjedelem teszt átlaga szignifikánsan különbözik a kísérletvezetők alapján képezett csoportokban (F(2,175)=3,862, p=0,023).
 
-![](Anova4.jpg)
+![ ](Anova4.jpg)
 
 ### Post-hoc tesztek az SPSS-ben
 
@@ -29,15 +29,15 @@ Az ANOVA-táblázat csak azt mutatja meg, hogy van-e szignifikáns különbség,
 
 A post-hoc tesztek elsősorban aszerint vannak csoportosítva, hogy a szórásegyezés feltétele teljesül-e. A próba kiválasztásánál két fontos szempontot kell figyelembe vennünk: mennyire könnyen lehet vele különbséget kimutatni (mennyire engedékeny), illetve mennyire megbízható. A két szempont között negatív összefüggés van, az engedékenyebb próbák kevésbé megbízhatók, és fordítva, a megbízhatók szigorúbbak. Az SPSS-ben a post-hoc tesztek e két szempont szerint vannak sorbarendezve, így például szórásegyezésnél a legelső felkínált próba, az LSD (Least Significant Difference), amellyel a legkorábban lehet különbséget kimutatni, ugyanakkor a megbízhatósága alacsony, továbbhaladva pedig nő a próbák megbízhatósága és szigorúsága. A leggyakrabban használt post-hoc tesztek közé tartozik például a Tukey’s b, illetve a Dunnett’s T3, ha a szórások különböznek. (Mindegyik post-hoc tesztről rövid ismertetőt találunk az SPSS Help menüjében).
 
-![](Anova5.jpg)
+![ ](Anova5.jpg)
 
 Ezúttal három post-hoc tesztet jelöltünk ki (mivel a Levene-teszt szórásegyezést mutatott, ezért a felső blokkból választottunk). Nézzük meg a különbségeket közöttük:
 
-![](Anova6a.jpg)
+![ ](Anova6a.jpg)
 
 A Tukey’s b és a Scheffe próba azonos eredményt mutat: nincs különbség a 2-es és a 3-as (p=0,109), sem a 3-as és az 1-es kísérletvezető által felvett tesztek átlaga között (p=0,901), csupán a 2-es és az 1-es kísérletvezető által felvett tesztek pontszáma különbözik (p<0,05). 
 
-![](Anova7.jpg)
+![ ](Anova7.jpg)
 
 Az LSD-teszt még egy különbséget jelez a kísérletvezetők között ellentétben az előző post hoc elemzésekkel:
 A 2-es és az 1-es kísérletvezető által felvett tesztek pontszáma szignifikánsan különbözik egymástól (p=0,007), akárcsak a 2-es és a 3-as kísérletvezető által felvett tesztek átlagos pontszáma is (p=0,050). A 3-as és az 1-es kísérletvezető által felvett tesztek átlaga között nincs szignifikáns különbség (p=0,640)
@@ -52,11 +52,11 @@ A post hoc tesztek eredménye alapján felmerül a gyanú, hogy az egyes kísér
 
 A variancia-analízis előtt itt is szükség lesz az adatok csoportosítására a kísérletvezetők szerint (ennek módja megtalálható a kétmintás t-próbánál), majd rakjuk egymás melletti oszlopokba a három csoport adatait. A varianciaanalízis az Eszközök > Adatelemzés > Egytényezős varianciaanalízisre kattintva érhető el. A szükséges beállításokat az alábbi ábra mutatja:
 
-![](Anova8.jpg)
+![ ](Anova8.jpg)
 
 A varianciaanalízis eredménye megegyezik az SPSS-ben kiszámítottal. Ebben az esetben is csak az derül ki, hogy van-e különbség a csoportok között, de az nem, hogy pontosan mely csoportok között. Ha ez utóbbi fontos a kutatásunk szempontjából, akkor kétmintás t-próbákkal tudjuk összehasonlítani a csoportjainkat (kevés csoportnál ez nem túl sok munka). Emellett arra is felhívjuk a figyelmet, hogy a szórásegyezés feltételét sem ellenőriztük a varianciaanalízis elvégzése előtt. Ezt is külön tudjuk ellenőrizni kétmintás F-próbákkal (ennek leírását lásd a kétmintás t-próbánál).
 
-![](Anova9.jpg)
+![ ](Anova9.jpg)
 
 ## Elemzés megoldása LibreOffice Calc-ban
 
