@@ -3,7 +3,7 @@
 * A Kruskal-Wallis próbának nincs előfeltétele. A próba paraméteres megfelelője az [[egyszempontos varianciaanalízis]], amelyet gyakran szívesebben használnak a Kruskal-Wallis helyett, mivel ennek szigorúbb feltételei folytán megbízhatóbb eredményeket kaphatunk. A legfontosabb döntési szempont, hogy az egyszempontos varianciaanalízis előfeltételei teljesülnek-e.
 
 ## Példa a Kruskal-Wallis próbához
-Egy kutatásban különböző évfolyamú diákok tantárgyi attitűdjét vizsgálták. Vajon az ötödik, nyolcadik és tizenkettedik évfolyamokra járó tanulók ugyanúgy szeretik-e az irodalom órákat? (Az adatok a [[statisztika.xls]] ’tantargyi_attitud’ fülénél találhatóak.)
+Egy kutatásban különböző évfolyamú diákok tantárgyi attitűdjét vizsgálták. Vajon az ötödik, nyolcadik és tizenkettedik évfolyamokra járó tanulók ugyanúgy szeretik-e az irodalom órákat? (Az adatok a [Statisztika.xls](Statisztika.xls) ’tantargyi_attitud’ fülénél találhatóak.)
 
 ## A próba kiválasztásának szempontjai
 Három egymástól független csoportunk van: az ötödik, a kilencedik és a tizenkettedik osztályos tanulók. Mivel az irodalom órák iránti attitűdöt ordinális változónak tekinthetjük, ezért a Kruskal-Wallis próbát végezzük el.
