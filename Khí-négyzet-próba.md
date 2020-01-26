@@ -11,14 +11,14 @@ Két független csoportunk van (aszerint, hogy melyik filmrészletet nézték) �
 ## Példa megoldása SPSS-ben
 A khí négyzet-próba az SPSS-ben az Analyze > Descriptive Statistics > Crosstabs parancsánál található. A szükséges beállításokat az alábbi ábra mutatja:
 
-![ ](khi2.jpg)
+![ ](Khi2.jpg)
 
 A Statistics gombra kattintva pipáld ki a Chi-square opciót!
 
 
 Az első táblázatban láthatjuk az egyes cellák elemszámait, alatta pedig a statisztikai próbák eredményét. Ez alapján megállapíthatjuk, hogy nincs szignifikáns különbség az eloszlásban a két csoportnál, ugyanannyi a párkapcsolatban élők aránya.
 
-![ ](khi3.jpg)
+![ ](Khi3.jpg)
 
 ## Khí négyzet-próba [[CogStat]]ban
 
