@@ -7,7 +7,7 @@
 
 ## Példa az egymintás t-próbához
 
-Egy rajzvizsgálat azt hasonlította össze, hogy mennyi természetes elem (növények, folyó, tó, stb.) veszi körül a vizsgálati személyek lakhelyét, illetve mennyi ilyen természetes elemre vágynának (ez utóbbi feltételnél egy olyan helyet rajzoltak le, ahol szívesen laknának). A felnőttek csoportjának életkori átlaga 25,62 év volt. Ezt a vizsgálatot megismételtük, és szeretnénk megtudni, hogy a vizsgálati csoportunk életkori átlaga megegyezik-e a korábbi vizsgálatban mérttel. (Az adatok megtalálhatók a [[Statisztika.xls]] ’lakhely’ fülénél.)
+Egy rajzvizsgálat azt hasonlította össze, hogy mennyi természetes elem (növények, folyó, tó, stb.) veszi körül a vizsgálati személyek lakhelyét, illetve mennyi ilyen természetes elemre vágynának (ez utóbbi feltételnél egy olyan helyet rajzoltak le, ahol szívesen laknának). A felnőttek csoportjának életkori átlaga 25,62 év volt. Ezt a vizsgálatot megismételtük, és szeretnénk megtudni, hogy a vizsgálati csoportunk életkori átlaga megegyezik-e a korábbi vizsgálatban mérttel. (Az adatok megtalálhatók a [Statisztika.xls](Statisztika.xls) ’lakhely’ fülénél.)
 
 ## A megfelelő próba kiválasztásának szempontjai:
 Mivel egyetlen csoportunk van (felnőttek), és egy életkorra vonatkozó adatot (ami arányskálának tekinthető) hasonlítunk össze egy adott értékkel, ezért a legmegfelelőbb statisztikai eljárás az egymintás t-próba.
