@@ -2,6 +2,8 @@
 
 Janacsek Karolina leírása letölthető a [Kísérletvezérlés és adatelemzés a kognitív tudományban](http://sites.google.com/site/kognitivmodszertan/) című könyv honlapjáról.
 
+<br>
+
 Erőelemzés az ingyenes [[G*Power]] programmal
 
 [Erőelemzés R-ben](http://www.statmethods.net/stats/power.html)
