@@ -4,14 +4,14 @@
 
 | | | | A vizsgált (függő) változó mérési szintje| |
 |---|---|---|---|---|
-| | | Nominális (kategorizált) | Legalább ordinális | Legalább intervallum 
-| | | Eloszlások vizsgálata | Középértékek vizsgálata | Középértékek vizsgálata
+| | |**Nominális (kategorizált)** |**Legalább ordinális** |**Legalább intervallum** 
+| | |**Eloszlások vizsgálata** |**Középértékek vizsgálata** |**Középértékek vizsgálata**
 | | | | | |
- Egyetlen adatsor (1 csoport, 1 változó) | | [[Illeszkedésvizsgálat]] | [[Egymintás Wilcoxon-próba]] | [[Egymintás t-próba]]
- Összetartozó minta <br>(Személyen belüli elrendezés) | 2 változó| [[McNemar-próba]] (csak dichotóm változókra) | [[Páros Wilcoxon-próba]]| [[Páros t-próba]] 
-| | 3 vagy több változó| [[Cochran Q-próba]] (csak dichotóm változókra) | [[Friedman-próba]]| [[Összetartozó mintás varianciaanalízis]]
- Független minta <br>(Személyek közti elrendezés)|  2 csoport| [[Khí négyzet-próba]] | [[Mann-Whitney próba]]| [[Kétmintás t-próba]] vagy [[Módosított t-próba]] (egyik csoport 1 fő)
-| | 3 vagy több csoport| [[Khí négyzet-próba]] | [[Kruskal-Wallis próba]] | [[Egyszempontos varianciaanalízis]]
+**Egyetlen adatsor (1 csoport, 1 változó)** | | [[Illeszkedésvizsgálat]] | [[Egymintás Wilcoxon-próba]] | [[Egymintás t-próba]]
+**Összetartozó minta <br>(Személyen belüli elrendezés)** | **2 változó** | [[McNemar-próba]] (csak dichotóm változókra) | [[Páros Wilcoxon-próba]]| [[Páros t-próba]] 
+| | **3 vagy több változó**| [[Cochran Q-próba]] (csak dichotóm változókra) | [[Friedman-próba]]| [[Összetartozó mintás varianciaanalízis]]
+**Független minta <br>(Személyek közti elrendezés)**|  **2 csoport** | [[Khí négyzet-próba]] | [[Mann-Whitney próba]]| [[Kétmintás t-próba]] vagy [[Módosított t-próba]] (egyik csoport 1 fő)
+| | **3 vagy több csoport** | [[Khí négyzet-próba]] | [[Kruskal-Wallis próba]] | [[Egyszempontos varianciaanalízis]]
 
 ### Hogyan használd a táblázatot?
 
