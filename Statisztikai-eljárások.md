@@ -29,7 +29,7 @@ A független csoport azt jelenti, hogy ugyanazokat a változókat vizsgáljuk k�
 
 ## Lásd még
 
-[Statkat](https://statkat.com/)
+[Statkat](https://statkat.com/) és a [Statkat táblázata](https://statkat.com/stattest_overview.php)
 
 [Az UCLA ATS összefoglaló táblázata](https://stats.idre.ucla.edu/other/mult-pkg/whatstat/)
 
