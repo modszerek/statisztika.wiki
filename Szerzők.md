@@ -1,4 +1,4 @@
-**Janacsek Karolina**
+**[Janacsek Karolina](https://sites.google.com/view/karolinajanacsek/home)**
 
 Email: [janacsekkarolina@gmail.com](mailto:janacsekkarolina@gmail.com)
 
@@ -6,7 +6,7 @@ ELTE
 
 <br>
 
-**Krajcsi Attila**
+**[Krajcsi Attila](https://www.attilakrajcsi.hu/)**
 
 Email: [krajcsi@gmail.com](mailto:krajcsi@gmail.com)
 
